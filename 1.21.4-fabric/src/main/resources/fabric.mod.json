@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "killeralert",
+  "version": "${version}",
+  "name": "KillerAlert",
+  "description": "Помечает убийц (железный меч) белыми 2D-трейсерами и выводит в чат детективов (лук). Переключение — K.",
+  "authors": ["You"],
+  "license": "MIT",
+  "icon": "killeralert.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.killeralert.KillerAlert"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
